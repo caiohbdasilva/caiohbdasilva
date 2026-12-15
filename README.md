@@ -2,7 +2,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiohbdasilva-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caiohbdasilva/)
 
-Sou estudante de Tecnologia da Informação, cursando **Ciência da Computação** na **Universidade Presbiteriana Mackenzie** e, em paralelo, o **Técnico em Desenvolvimento de Sistemas** pelo **SENAI**. Gosto de aprender na prática: a maior parte do que sei hoje veio de colocar a mão no código, errar, ajustar e testar de novo.
+## Estatísticas do GitHub ⚡
+
+<div align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=caiohbdasilva&show_icons=true&locale=pt-br&include_all_commits=true&bg_color=151515&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiohbdasilva&layout=compact&langs_count=7&locale=pt-br&bg_color=151515&title_color=ffffff&text_color=c9d1d9"/>
+</div>
+
+
+Prazer, me chamo Caio! Sou estudante de Tecnologia da Informação, cursando **Ciência da Computação** na **Universidade Presbiteriana Mackenzie** e, em paralelo, o **Técnico em Desenvolvimento de Sistemas** pelo **SENAI**. Gosto de aprender na prática: a maior parte do que sei hoje veio de colocar a mão no código, errar, ajustar e testar de novo.
 
 Sou uma pessoa comunicativa, proativa e "desenrolada" — gosto de resolver problemas, buscar soluções por conta própria e trocar ideia com quem está por perto. Estou construindo minha base em desenvolvimento de sistemas e pretendo seguir evoluindo como desenvolvedor full stack.
 
