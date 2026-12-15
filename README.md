@@ -1,4 +1,4 @@
-# Olá, eu sou o Caio 👋
+# É o Caio, sou eu!👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiohbdasilva-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caiohbdasilva/)
 
