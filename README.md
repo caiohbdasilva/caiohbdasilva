@@ -5,7 +5,7 @@
 ## Estatísticas do GitHub ⚡
 
 <div align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=caiohbdasilva&show_icons=true&locale=pt-br&include_all_commits=true&bg_color=151515&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=caiohbdasilva&show_icons=true&locale=pt-br&include_all_commits=true&bg_color=151515&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff"&custom_title=Minhas%20Estatísticas/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiohbdasilva&layout=compact&langs_count=7&locale=pt-br&bg_color=151515&title_color=ffffff&text_color=c9d1d9"/>
 </div>
 
