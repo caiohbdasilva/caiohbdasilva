@@ -38,8 +38,6 @@ Essa combinação me dá uma base bem completa: o técnico foca em desenvolvimen
 ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
 
-Padrão em camadas: Controllers · Services · Repositories · Interfaces
-
 **Banco de Dados**
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
@@ -55,6 +53,7 @@ Padrão em camadas: Controllers · Services · Repositories · Interfaces
 
 ## 🚀 Alguns projetos
 
+- **[OurMusic](https://github.com/ourmusic)** — Plataforma web Full-Stack de catálogo musical colaborativo com reprodução integrada via YouTube, projeto une engenharia de dados relacional, arquitetura em camadas contratuais com autenticação blindada e persistência no banco.
 - **[PizzariaSenaiMVC](https://github.com/caiohbdasilva/PizzariaSenaiMVC)** — Sistema de cadastro de produtos em ASP.NET Core MVC, com EF Core, separação em camadas (Repository/Service) e persistência em SQL Server.
 - **[HardReserve](https://github.com/caiohbdasilva/HardReserve)** — Sistema de reservas construído com a mesma arquitetura em camadas, explorando Controllers, Services e Repositories.
 - **[Bibliotec_MVC_DEV](https://github.com/caiohbdasilva/Bibliotec_MVC_DEV)** — Sistema de biblioteca em ASP.NET Core MVC, praticando o padrão ensinado em aula.
